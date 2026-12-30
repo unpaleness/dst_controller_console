@@ -1,9 +1,9 @@
 name = "Controller Console"
 description = locale == "ru"
-    and "Позволяет назначить кнопку геймпада для открытия консоли. В настройках управления выберите контроллер и найдите действие консоли в конце списка."
-    or "Bind a gamepad button to open the console. In Options, select your controller and find Debug Console at the end of the Controls list."
+    and "В настройках управления геймпадом найдите консоль в конце списка. На Steam Deck нажмите Y для снятия старой привязки, X для сохранения. Для L4/L5/R4/R5 выберите «Задняя кнопка». После закрытия клавиатуры нажмите A для выполнения команды или X для редактирования."
+    or "Find Debug Console at the end of Controls. On Steam Deck, press Y to clear the old binding and X to apply. Choose Rear button for L4/L5/R4/R5. After closing the keyboard, press A to run or X to edit."
 author = "unpaleness"
-version = "0.0.1"
+version = "0.0.2"
 
 api_version = 10
 

@@ -13,4 +13,11 @@ AddGamePostInit(function()
         end
         return BuildControlGroup(self, is_valid_fn, device_type, initial_device_id, control, ...)
     end
+
+    if GLOBAL.IsSteamDeck() then
+        local deck = require("controller_console/deck")
+        deck.InstallInput()
+        AddClassPostConstruct("screens/redux/optionsscreen", require("controller_console/options"))
+        AddClassPostConstruct("screens/consolescreen", require("controller_console/console"))
+    end
 end)
